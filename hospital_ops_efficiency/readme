@@ -1,0 +1,25 @@
+# Hospital Operations & Efficiency
+
+Operational planning notebooks for beds, emergency flow, workforce pressure, and supply reliability.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Census and throughput | Drive crowding, delay, and staffing strain | Synthetic operations data cannot capture every local policy or surge effect |
+| Staffing and turnover | Often explain why the same demand level leads to different outcomes | Observed strain may reflect workflow design, not individual performance |
+| Supply timing | Connects procurement reliability to bedside operations | Lead-time assumptions vary by vendor and product class |
+
+## Notebooks
+
+1. **[01_bed_occupancy_forecasting.ipynb](01_bed_occupancy_forecasting.ipynb)**: Capacity teams forecast occupancy to anticipate crowding, discharge pressure, and bed-placement friction before those issues cascade across the hospital.
+1. **[02_emergency_dept_wait_time.ipynb](02_emergency_dept_wait_time.ipynb)**: Emergency departments need transparent forecasting of wait pressure so leaders can reduce delays that affect safety, experience, and equity.
+1. **[03_operating_theater_scheduling.ipynb](03_operating_theater_scheduling.ipynb)**: Schedulers need a quick estimate of delay risk when turnover, case length, and staffing combine to threaten the daily operating list.
+1. **[04_staff_burnout_risk_prediction.ipynb](04_staff_burnout_risk_prediction.ipynb)**: Operations leaders increasingly monitor workload signals so they can intervene before chronic strain turns into burnout and unsafe staffing conditions.
+1. **[05_supply_chain_inventory_optimization.ipynb](05_supply_chain_inventory_optimization.ipynb)**: Hospitals need forward-looking inventory analytics so supply gaps do not quietly undermine care quality or cause last-minute substitutions.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

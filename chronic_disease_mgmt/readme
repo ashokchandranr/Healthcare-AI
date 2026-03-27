@@ -1,0 +1,25 @@
+# Chronic Disease Management
+
+Longitudinal monitoring notebooks for diabetes, hypertension, COPD, pain, and heart-failure progression.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Symptom and physiologic trends | Expose deterioration that may not be obvious in a single visit | Synthetic trends smooth away real-world noise and adherence gaps |
+| Behavior and adherence | Provide context for self-management burden | Behavioral features can reflect resource constraints, not willingness |
+| Risk progression | Keeps focus on early intervention rather than crisis response | Predicted progression is still uncertain and should not be overstated |
+
+## Notebooks
+
+1. **[01_diabetes_longterm_tracking.ipynb](01_diabetes_longterm_tracking.ipynb)**: Chronic-care programs track glucose and self-management patterns over time so they can respond before control worsens.
+1. **[02_hypertension_risk_monitoring.ipynb](02_hypertension_risk_monitoring.ipynb)**: Outpatient monitoring programs often combine blood pressure, adherence, and behavior signals when looking for people drifting into higher risk.
+1. **[03_copd_exacerbation_forecasting.ipynb](03_copd_exacerbation_forecasting.ipynb)**: COPD care pathways benefit from short-horizon forecasting that identifies when symptom burden and inhaler patterns point toward escalation.
+1. **[04_chronic_pain_pattern_recognition.ipynb](04_chronic_pain_pattern_recognition.ipynb)**: Chronic pain programs often need to recognize different symptom-management patterns rather than treating every patient trajectory as the same.
+1. **[05_heart_failure_risk_progression.ipynb](05_heart_failure_risk_progression.ipynb)**: Longitudinal heart-failure management depends on spotting whether fluid, vitals, and prior burden are trending toward instability.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

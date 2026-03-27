@@ -1,0 +1,25 @@
+# Public Health & Epidemiology
+
+Population-level notebooks for outbreak dynamics, prevention uptake, environmental exposure, and social determinants.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Transmission and mobility | Shape how quickly community risk changes over time | Real outbreaks depend on reporting lag and intervention timing |
+| Exposure and access variables | Tie environment and service access to population outcomes | Ecological signals do not prove individual-level causation |
+| Prevention coverage | Shows where outreach may matter most | Coverage estimates often hide local heterogeneity |
+
+## Notebooks
+
+1. **[01_outbreak_spread_modeling.ipynb](01_outbreak_spread_modeling.ipynb)**: Epidemiology teams need a synthetic view of how contact patterns, mobility, and prevention coverage translate into outbreak growth pressure.
+1. **[02_population_health_risk.ipynb](02_population_health_risk.ipynb)**: Community-health teams often combine burden, access, and environmental signals when deciding where to focus preventive programs.
+1. **[03_vaccine_uptake_prediction.ipynb](03_vaccine_uptake_prediction.ipynb)**: Public-health outreach teams want a transparent view of where vaccine uptake may stall so they can adapt communication and service design.
+1. **[04_air_quality_health_impact.ipynb](04_air_quality_health_impact.ipynb)**: Environmental-health analysts need to estimate how air-quality conditions may influence near-term respiratory burden in a community.
+1. **[05_social_determinants_of_health.ipynb](05_social_determinants_of_health.ipynb)**: Grouping community profiles can help public-health learners see how access, burden, and environment create different patterns of need.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

@@ -1,0 +1,25 @@
+# Medical Imaging & Computer Vision
+
+Radiology and pathology simulations that use extracted image-like features instead of protected clinical images.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Radiomics features | Approximate texture, contrast, and morphology without sharing protected images | Feature surrogates cannot capture the full spatial complexity of medical imaging |
+| Region-level summaries | Support fast education on segmentation or lesion-review logic | Real annotation quality varies considerably across sites |
+| Workflow priority | Helps explain triage rather than automated diagnosis | Imaging tools should always be checked against the original study and report context |
+
+## Notebooks
+
+1. **[01_xray_pneumonia_classification.ipynb](01_xray_pneumonia_classification.ipynb)**: Chest-imaging workflows often begin with extracted features that signal diffuse opacity and irregular lung texture before a radiologist confirms the interpretation.
+1. **[02_mri_brain_tumor_segmentation_sim.ipynb](02_mri_brain_tumor_segmentation_sim.ipynb)**: Segmentation education often starts with patch-level feature summaries that mimic where tumor tissue is more likely than background tissue.
+1. **[03_retina_vessel_extraction_sim.ipynb](03_retina_vessel_extraction_sim.ipynb)**: Ophthalmic imaging pipelines often rely on contrast and morphology signals when separating likely vessel structures from background noise.
+1. **[04_ct_scan_lesion_detection_sim.ipynb](04_ct_scan_lesion_detection_sim.ipynb)**: CT triage workflows often need a way to surface lesion-like regions whose appearance deviates sharply from the surrounding norm.
+1. **[05_histology_cancer_cell_clustering.ipynb](05_histology_cancer_cell_clustering.ipynb)**: Pathology education benefits from grouping cellular feature patterns into interpretable archetypes rather than jumping directly to a hard diagnosis label.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

@@ -1,0 +1,25 @@
+# Billing, Fraud & Claims Integrity
+
+Administrative and claims-analytics notebooks for denials, anomalies, coding risk, and payer eligibility workflows.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Coding and documentation | Reveal whether the claim story looks internally consistent | Administrative data can reflect workflow variation rather than intent |
+| Provider patterns | Help surface outliers at the profile level | Outlier does not automatically mean fraud or abuse |
+| Eligibility and authorization | Connect operational gaps to downstream denial risk | Missing information can stem from system friction rather than patient behavior |
+
+## Notebooks
+
+1. **[01_claim_denial_prediction.ipynb](01_claim_denial_prediction.ipynb)**: Revenue-cycle teams forecast denial risk so they can intervene on documentation or authorization issues before a claim is submitted.
+1. **[02_billing_anomaly_detection.ipynb](02_billing_anomaly_detection.ipynb)**: Claims integrity teams often want a fast anomaly screen that surfaces records with unusual coding or billing combinations.
+1. **[03_upcoding_risk_scoring.ipynb](03_upcoding_risk_scoring.ipynb)**: Coding integrity reviews often focus on whether documentation and case complexity actually support the billed level of service.
+1. **[04_insurance_provider_profiling.ipynb](04_insurance_provider_profiling.ipynb)**: Provider profiling can help learners understand which billing-pattern archetypes deserve a different type of compliance or education follow-up.
+1. **[05_patient_eligibility_verification.ipynb](05_patient_eligibility_verification.ipynb)**: Eligibility verification reduces avoidable billing failures by surfacing missing coverage details or timing gaps before care is delivered.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

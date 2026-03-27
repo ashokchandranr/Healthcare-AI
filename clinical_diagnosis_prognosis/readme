@@ -1,0 +1,25 @@
+# Clinical Diagnosis & Prognosis
+
+Risk stratification, prognosis, and early-warning workflows that support clinicians and care teams.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Vitals and labs | Expose acuity, chronic burden, and physiologic instability | Synthetic values simplify missingness and measurement delay |
+| Utilization history | Shows recurrence and care-fragmentation risk | Past utilization can reflect system barriers as well as disease severity |
+| Access factors | Affects follow-up success and equitable intervention design | Access proxies must not be mistaken for patient motivation |
+
+## Notebooks
+
+1. **[01_diabetes_risk_prediction.ipynb](01_diabetes_risk_prediction.ipynb)**: Primary-care teams need a transparent way to identify people whose metabolic profile suggests elevated diabetes risk before complications accumulate.
+1. **[02_heart_failure_prognosis.ipynb](02_heart_failure_prognosis.ipynb)**: Cardiology teams often need a concise risk view that combines physiology and prior utilization when monitoring patients with heart failure.
+1. **[03_patient_readmission_risk.ipynb](03_patient_readmission_risk.ipynb)**: Hospitals want to reduce avoidable readmissions while preserving patient-centered discharge planning and fair access to follow-up resources.
+1. **[04_sepsis_early_warning.ipynb](04_sepsis_early_warning.ipynb)**: Early warning signals are valuable when clinicians need to separate ordinary fluctuation from patterns that justify urgent escalation for possible sepsis.
+1. **[05_kidney_disease_classification.ipynb](05_kidney_disease_classification.ipynb)**: Nephrology and primary-care teams often need a simple classification view that combines renal function, chronic risk, and prior burden.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

@@ -1,0 +1,25 @@
+# Mental Health Analytics
+
+Synthetic mental-health notebooks for language, stress, anxiety, mood-cycle, and wellbeing monitoring workflows.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Language and sentiment | Can reveal distress, coping, and stabilization patterns | Text signals are ambiguous and deeply context-dependent |
+| Sleep and activity variability | Often shift alongside mental-health changes | These signals are indirect and must not be overinterpreted |
+| Support engagement | Adds context for whether the person is connected to care | Engagement can be constrained by access or trust, not just symptom change |
+
+## Notebooks
+
+1. **[01_depression_indicator_nlp.ipynb](01_depression_indicator_nlp.ipynb)**: Behavioral-health teams may use lightweight language analytics to spot patterns that sound more concerning than a routine check-in.
+1. **[02_stress_pattern_recognition.ipynb](02_stress_pattern_recognition.ipynb)**: Stress-recognition workflows often combine physiologic variability, social withdrawal, and workload cues to separate routine strain from escalating stress.
+1. **[03_anxiety_level_prediction.ipynb](03_anxiety_level_prediction.ipynb)**: Learners can use a continuous anxiety burden score to understand how multiple small signals accumulate into a more concerning pattern.
+1. **[04_bipolar_cycle_forecasting.ipynb](04_bipolar_cycle_forecasting.ipynb)**: Mood-cycle forecasting is a useful teaching example because it shows how instability signals can be modeled without claiming deterministic episode prediction.
+1. **[05_mental_wellbeing_sentiment.ipynb](05_mental_wellbeing_sentiment.ipynb)**: Wellbeing programs often want a light-touch way to distinguish improving, stable, and declining sentiment in self-reported check-ins.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

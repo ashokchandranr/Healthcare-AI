@@ -1,0 +1,25 @@
+# Healthcare Ethics, Explainability & Bias
+
+Notebook-first workflows for fairness review, explainability, privacy-aware synthetic data, and ethical decision support.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Fairness metrics | Reveal whether aggregate performance hides subgroup harm | Fairness cannot be reduced to one metric or one subgroup |
+| Explainability and override behavior | Help determine whether a model is understandable enough for use | Interpretability does not guarantee fairness or validity |
+| Privacy and release strategy | Connect utility gains to governance and disclosure risk | Synthetic data can still leak structure if handled poorly |
+
+## Notebooks
+
+1. **[01_model_fairness_assessment.ipynb](01_model_fairness_assessment.ipynb)**: Healthcare teams should test whether apparently strong performance stays reasonable across groups with different access conditions.
+1. **[02_explainable_clinical_ai.ipynb](02_explainable_clinical_ai.ipynb)**: Explainability matters when clinicians need to understand why a model is surfacing a case rather than treating the score as an opaque answer.
+1. **[03_privacy_preserving_synthetic_data.ipynb](03_privacy_preserving_synthetic_data.ipynb)**: Teams often want to share useful healthcare data for learning or prototyping without exposing identifiable or sensitive records.
+1. **[04_algorithmic_bias_mitigation.ipynb](04_algorithmic_bias_mitigation.ipynb)**: Once a fairness gap is visible, teams need to explore whether a mitigation step improves equity enough to justify the operational trade-off.
+1. **[05_ethical_decision_support_sim.ipynb](05_ethical_decision_support_sim.ipynb)**: Ethical decision-support workflows should make benefit, harm, oversight, and fairness considerations visible rather than hiding them inside a single opaque score.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.

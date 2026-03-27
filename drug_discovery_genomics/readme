@@ -1,0 +1,25 @@
+# Drug Discovery & Genomics
+
+Synthetic molecule, protein, and genomics notebooks that keep the learning workflow lightweight and interpretable.
+
+## Workflow Lens
+
+| Signal or Workflow Lens | Why It Matters | Caveat |
+| --- | --- | --- |
+| Molecular descriptors | Expose solubility, permeability, and chemical tractability patterns | Descriptor-based surrogates are not substitutes for wet-lab validation |
+| Genomic features | Summarize pathway behavior and expression structure | Synthetic genomics data smooths away many batch and platform effects |
+| Similarity and ranking signals | Help learners reason about prioritization under uncertainty | Similarity does not prove causality or clinical utility |
+
+## Notebooks
+
+1. **[01_molecule_solubility_prediction.ipynb](01_molecule_solubility_prediction.ipynb)**: Discovery teams often estimate solubility early because poor solubility can make otherwise interesting compounds difficult to progress.
+1. **[02_gene_expression_clustering.ipynb](02_gene_expression_clustering.ipynb)**: Gene-expression clustering helps learners see how pathway-level signals can reveal different biological states without committing to a hard outcome label too early.
+1. **[03_protein_structure_regression.ipynb](03_protein_structure_regression.ipynb)**: Structure-informed models can help researchers reason about how descriptor-level features relate to a synthetic protein-stability outcome.
+1. **[04_mutation_risk_scoring.ipynb](04_mutation_risk_scoring.ipynb)**: Variant prioritization workflows need a ranking logic that highlights which mutations may warrant deeper interpretation first.
+1. **[05_drug_repurposing_similarity.ipynb](05_drug_repurposing_similarity.ipynb)**: Repurposing workflows often start with a similarity-style score that helps narrow a wide search space into a smaller expert review set.
+
+## Teaching Notes
+
+- These notebooks follow the shared Healthcare-AI 10-step pattern from `QUALITY_STANDARD.md`.
+- Synthetic data is used to preserve privacy and keep the lessons runnable in Colab or local Jupyter.
+- Model outputs are framed as decision support for human review, not autonomous clinical, operational, or compliance authority.
